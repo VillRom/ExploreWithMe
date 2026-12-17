@@ -1,6 +1,8 @@
 package ru.practicum.explorewithme.location.dto;
 
+import lombok.AccessLevel;
 import lombok.Data;
+import lombok.experimental.FieldDefaults;
 import ru.practicum.explorewithme.events.model.Event;
 
 import java.util.List;
@@ -9,15 +11,16 @@ import java.util.List;
  * A DTO for the {@link ru.practicum.explorewithme.location.model.SpecificLocation} entity
  */
 @Data
+@FieldDefaults(level = AccessLevel.PRIVATE)
 public class UpdateSpecificLocationDto {
 
-    private String name;
+    String name;
 
-    private Double longitude;
+    Double longitude;
 
-    private Double latitude;
+    Double latitude;
 
-    private Integer radius;
+    Integer radius;
 
-    private List<Event> events;
+    List<Event> events;
 }
